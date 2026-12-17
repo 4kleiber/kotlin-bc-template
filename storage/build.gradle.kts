@@ -23,7 +23,7 @@ val mockitoAgent = configurations.create("mockitoAgent")
 
 dependencies {
     mockitoAgent("org.mockito:mockito-core") { isTransitive = false }
-    val flywayVersion = "13.13.0"
+    val flywayVersion = "13.15.0"
 
     val exposedVersion = "1.6.2"
     implementation(project(":domain"))
